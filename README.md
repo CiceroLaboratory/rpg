@@ -13,10 +13,7 @@ Finally, create a div element with id set to game within your body.
 # Step 2
 
 Now you can start writing your JavaScript. Begin by creating a script element. This element is used to load JavaScript into your HTML file.
-Example Code
-<script>
-  // JavaScript code goes here
-</script>
+Example Code <script> // JavaScript code goes here</script>
 
 # Step 3
 
@@ -71,6 +68,7 @@ In your role playing game, users will be able to track their stats, buy weapons,
 Create four div elements within your #game element. Give them the following respective id values, in order: stats, controls, monsterStats, and text.
 
 # Step 12
+
 Create three span elements within your #stats element. Give each of them the class stat. Then give the first one the text XP: 0, the second one the text Health: 100, and the third one the text Gold: 50.
 
 # Step 13
@@ -87,7 +85,7 @@ For your #controls element, create three button elements. The first should have 
 # Step 15
 
 JavaScript interacts with the HTML using the Document Object Model, or DOM. The DOM is a tree of objects that represents the HTML. You can access the HTML using the document object, which represents your entire HTML document.
-One method for finding specific elements in your HTML is using the querySelector() method. The querySelector() method takes a CSS selector as an argument and returns the first element that matches that selector. For example, to find the <h1> element in your HTML, you would write:
+One method for finding specific elements in your HTML is using the querySelector() method. The querySelector() method takes a CSS selector as an argument and returns the first element that matches that selector. For example, to find the h1 element in your HTML, you would write:
 Example Code
 let h1 = document.querySelector("h1");
 Note that h1 is a string and matches the CSS selector you would use.
